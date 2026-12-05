@@ -31,10 +31,10 @@ def part1(codes):
     return result
 
 def part2(codes):
-    return part1(codes)
+    return part1([''.join(codes)])
 
 p1 = part1(codes)
-p2 = part2([''.join(codes)])
+p2 = part2(codes)
 
 print(f"PART 1: {p1}")
 print(f"PART 2: {p2}")
