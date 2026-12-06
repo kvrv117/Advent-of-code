@@ -16,12 +16,11 @@ def part1():
 
     return sum(nums)
 
+was_called = set()
+
 def part2():
     was_called = set([0])
     return sum(dfs(0))
-
-
-was_called = set()
 
 def dfs(A):
     if len(str(A)) >= 5:
